@@ -1,0 +1,16 @@
+version: 2
+
+updates:
+  - package-ecosystem: "gradle"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
+      timezone: "Europe/Paris"
+    open-pull-requests-limit: 4
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
