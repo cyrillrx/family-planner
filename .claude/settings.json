@@ -11,7 +11,8 @@
     "git-workflow@cyrillrx-conventions": true,
     "kotlin-conventions@cyrillrx-conventions": true,
     "compose-conventions@cyrillrx-conventions": true,
-    "coding-conventions@cyrillrx-conventions": true
+    "coding-conventions@cyrillrx-conventions": true,
+    "project-health@cyrillrx-conventions": true
   },
   "permissions": {
     "allow": [
